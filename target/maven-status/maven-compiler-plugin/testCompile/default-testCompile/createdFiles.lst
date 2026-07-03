@@ -1,0 +1,8 @@
+com\ecommerce\auth\AuthControllerTest.class
+com\ecommerce\EcommerceApplicationTests.class
+com\ecommerce\integration\PurchaseLifecycleTest.class
+com\ecommerce\order\OrderServiceTest.class
+com\ecommerce\cart\CartServiceTest.class
+com\ecommerce\common\exception\GlobalExceptionHandlerTest.class
+com\ecommerce\auth\AuthServiceTest.class
+com\ecommerce\catalog\CatalogServiceTest.class
